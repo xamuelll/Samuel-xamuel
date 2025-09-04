@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho do xamu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        
+        <h1>Trabalho do Samuel</h1>
+        
+        <img src="paisagem-natural-da-áustria-hallstatt-panorama-aldeia-com-lago-e-montanha-211203204.webp" alt=""id="imagem" style="width: 500px;">
+    </main>
+    
+   <script>
+        const titulo  = document.getElementsByTagName("h1");
+
+        const lista = document.getElementById("lista");
+
+        const imagem = document.getElementById("imagem");
+
+        imagem.addEventListener('mouseover', dentro)
+        imagem.addEventListener('mouseout', fora);
+
+        function dentro(){
+            imagem.src = "paisagem-natural-da-áustria-hallstatt-panorama-aldeia-com-lago-e-montanha-211203204.webp";
+        }
+
+        function fora(){
+            imagem.src = "pngtree-serene-mountain-landscape-at-sunset-with-layered-peaks-and-valleys-shrouded-image_17191112.jpg";
+        }
+
+        lista.style.border = "1px solid black";
+
+        titulo[0].innerHTML = "Trabalho do Samuel";
+
+    </script>
+
+</body>
+</html>

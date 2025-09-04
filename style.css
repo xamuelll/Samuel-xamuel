@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #8580d0;
+    background-color: #efe5e5;
+    padding: 10px;
+}
+
+main {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.centered {
+    text-align: center;
+  }
+  
+  img {
+    width: 1000px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+  }
+  img:hover {
+    transform:  scale(1.05);
+  }
